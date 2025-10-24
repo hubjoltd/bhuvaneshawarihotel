@@ -1,8 +1,10 @@
 import type { Room, Availability, HotelInfo } from "@shared/schema";
-import deluxeImage from "../attached_assets/generated_images/Deluxe_room_interior_f52b6a5d.png";
-import standardImage from "../attached_assets/generated_images/Standard_room_interior_45771f5d.png";
-import suiteImage from "../attached_assets/generated_images/Luxury_suite_interior_1d138539.png";
-import familyImage from "../attached_assets/generated_images/Family_room_interior_de5c2ff5.png";
+
+// Image paths for frontend to resolve
+const deluxeImage = "/attached_assets/generated_images/Deluxe_room_interior_f52b6a5d.png";
+const standardImage = "/attached_assets/generated_images/Standard_room_interior_45771f5d.png";
+const suiteImage = "/attached_assets/generated_images/Luxury_suite_interior_1d138539.png";
+const familyImage = "/attached_assets/generated_images/Family_room_interior_de5c2ff5.png";
 
 export interface IStorage {
   getRooms(): Promise<Room[]>;
