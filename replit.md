@@ -1,8 +1,8 @@
-# Hotel Booking Mobile Web App
+# Bhuvaneshwari Hotel Booking Mobile Web App
 
 ## Overview
 
-This is a modern, mobile-first hotel booking web application designed for browsing rooms, checking availability, and contacting the hotel directly via phone or WhatsApp. The application emphasizes visual storytelling through high-quality imagery, intuitive navigation, and a seamless user experience without requiring user authentication. Built with React, Express, and designed with a premium hospitality aesthetic inspired by platforms like Airbnb and Booking.com.
+This is a modern, mobile-first hotel booking web application for Bhuvaneshwari hotel designed for browsing rooms, checking availability, and contacting the hotel directly via phone or WhatsApp. The application emphasizes visual storytelling through high-quality imagery, intuitive navigation, and a seamless user experience without requiring user authentication. Built with React, Express, and designed with a premium hospitality aesthetic inspired by platforms like Airbnb and Booking.com.
 
 ## User Preferences
 

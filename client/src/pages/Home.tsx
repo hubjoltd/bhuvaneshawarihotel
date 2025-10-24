@@ -46,7 +46,7 @@ export default function Home() {
       <div className="relative h-[60vh] min-h-[400px] overflow-hidden">
         <img
           src={heroImage}
-          alt="Luxury Hotel"
+          alt="Bhuvaneshwari hotel"
           className="w-full h-full object-cover"
           data-testid="img-hero"
         />
@@ -54,7 +54,7 @@ export default function Home() {
         
         <div className="absolute inset-0 flex flex-col justify-end p-6 pb-12">
           <h1 className="text-4xl font-bold text-white mb-2 font-serif" data-testid="text-hero-title">
-            Welcome to Luxury Haven
+            Welcome to Bhuvaneshwari hotel
           </h1>
           <p className="text-lg text-white/90 mb-1 flex items-center gap-2" data-testid="text-hero-subtitle">
             <MapPin className="w-4 h-4" />

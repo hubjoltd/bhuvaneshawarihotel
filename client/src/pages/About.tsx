@@ -1,4 +1,6 @@
+import { Link } from "wouter";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import { 
   Shield, 
   Clock, 
@@ -8,7 +10,8 @@ import {
   Utensils,
   MapPin,
   Phone,
-  Mail
+  Mail,
+  FileText
 } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import aboutImage from "@assets/generated_images/Hotel_lobby_about_page_3ef8dfec.png";
@@ -100,12 +103,12 @@ export default function About() {
           {/* About Section */}
           <div>
             <h2 className="text-xl font-bold text-foreground mb-3 font-serif" data-testid="text-about-welcome">
-              Welcome to Luxury Haven
+              Welcome to Bhuvaneshwari hotel
             </h2>
             <div className="space-y-3 text-foreground leading-relaxed">
               <p>
                 Experience the perfect blend of modern luxury and warm hospitality at 
-                Luxury Haven. Located in the heart of Paradise City, our boutique hotel 
+                Bhuvaneshwari hotel. Located in the heart of Paradise City, our boutique hotel 
                 offers an unforgettable stay for both business and leisure travelers.
               </p>
               <p>
@@ -160,7 +163,7 @@ export default function About() {
                 <div>
                   <p className="text-sm font-medium text-foreground">Address</p>
                   <p className="text-sm text-muted-foreground">
-                    123 Luxury Street, Paradise City, PC 12345
+                    98, CBI Road, Lakshmi Block, 10th Cross, Mangalagiri RT Nagar Post, Bengaluru
                   </p>
                 </div>
               </div>
@@ -169,7 +172,7 @@ export default function About() {
                 <Phone className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-sm font-medium text-foreground">Phone</p>
-                  <p className="text-sm text-muted-foreground">+91 123 456 7890</p>
+                  <p className="text-sm text-muted-foreground">+91 9945779967</p>
                 </div>
               </div>
 
@@ -177,7 +180,7 @@ export default function About() {
                 <Mail className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-sm font-medium text-foreground">Email</p>
-                  <p className="text-sm text-muted-foreground">info@luxuryhaven.com</p>
+                  <p className="text-sm text-muted-foreground">info@bhuvaneshwarihotel.com</p>
                 </div>
               </div>
 
@@ -212,7 +215,7 @@ export default function About() {
           <Card className="bg-primary/5 border-primary/20">
             <CardContent className="p-6">
               <h3 className="text-lg font-bold text-foreground mb-3 text-center">
-                Why Choose Luxury Haven?
+                Why Choose Bhuvaneshwari hotel?
               </h3>
               <ul className="space-y-2 text-sm text-foreground">
                 <li className="flex items-start gap-2">
@@ -236,6 +239,30 @@ export default function About() {
                   <span>Flexible booking and cancellation policies</span>
                 </li>
               </ul>
+            </CardContent>
+          </Card>
+
+          {/* Privacy Policy Link */}
+          <Card>
+            <CardContent className="p-6">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                    <FileText className="w-5 h-5 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-foreground">Privacy Policy</h3>
+                    <p className="text-sm text-muted-foreground">
+                      Learn about our data practices
+                    </p>
+                  </div>
+                </div>
+                <Link href="/privacy-policy">
+                  <Button variant="outline" size="sm">
+                    View Policy
+                  </Button>
+                </Link>
+              </div>
             </CardContent>
           </Card>
         </div>

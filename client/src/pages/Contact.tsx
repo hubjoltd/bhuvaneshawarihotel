@@ -35,12 +35,12 @@ export default function Contact() {
   });
 
   const handleCall = () => {
-    window.location.href = "tel:+911234567890";
+    window.location.href = "tel:+919945779967";
   };
 
   const handleWhatsApp = () => {
     const message = "Hi! I'd like to inquire about room availability.";
-    window.open(`https://wa.me/911234567890?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/919945779967?text=${encodeURIComponent(message)}`, '_blank');
   };
 
   const onSubmit = async (data: Enquiry) => {
@@ -64,7 +64,7 @@ Message: ${data.message}
 
       // Redirect to WhatsApp with pre-filled message
       window.open(
-        `https://wa.me/911234567890?text=${encodeURIComponent(message)}`,
+        `https://wa.me/919945779967?text=${encodeURIComponent(message)}`,
         '_blank'
       );
 
@@ -136,7 +136,7 @@ Message: ${data.message}
               <Phone className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
               <div>
                 <p className="text-sm font-medium text-foreground">Phone</p>
-                <p className="text-sm text-muted-foreground">+91 123 456 7890</p>
+                <p className="text-sm text-muted-foreground">+91 9945779967</p>
               </div>
             </div>
 
@@ -144,7 +144,7 @@ Message: ${data.message}
               <Mail className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
               <div>
                 <p className="text-sm font-medium text-foreground">Email</p>
-                <p className="text-sm text-muted-foreground">info@luxuryhaven.com</p>
+                <p className="text-sm text-muted-foreground">info@bhuvaneshwarihotel.com</p>
               </div>
             </div>
 
@@ -153,7 +153,7 @@ Message: ${data.message}
               <div>
                 <p className="text-sm font-medium text-foreground">Address</p>
                 <p className="text-sm text-muted-foreground">
-                  123 Luxury Street, Paradise City, PC 12345
+                  98, CBI Road, Lakshmi Block, 10th Cross, Mangalagiri RT Nagar Post, Bengaluru
                 </p>
               </div>
             </div>

@@ -104,12 +104,12 @@ export class MemStorage implements IStorage {
     ];
 
     this.hotelInfo = {
-      name: "Luxury Haven",
+      name: "Bhuvaneshwari hotel",
       description: "A boutique hotel offering modern luxury and exceptional service",
-      phone: "+911234567890",
-      whatsapp: "911234567890",
-      email: "info@luxuryhaven.com",
-      address: "123 Luxury Street, Paradise City, PC 12345",
+      phone: "+919945779967",
+      whatsapp: "919945779967",
+      email: "info@bhuvaneshwarihotel.com",
+      address: "98, CBI Road, Lakshmi Block, 10th Cross, Mangalagiri RT Nagar Post, Bengaluru",
       checkInTime: "2:00 PM",
       checkOutTime: "11:00 AM",
       policies: [

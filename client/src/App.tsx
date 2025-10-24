@@ -9,6 +9,7 @@ import Rooms from "@/pages/Rooms";
 import Calendar from "@/pages/Calendar";
 import Contact from "@/pages/Contact";
 import About from "@/pages/About";
+import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/calendar" component={Calendar} />
       <Route path="/contact" component={Contact} />
       <Route path="/about" component={About} />
+      <Route path="/privacy-policy" component={PrivacyPolicy} />
       <Route component={NotFound} />
     </Switch>
   );
