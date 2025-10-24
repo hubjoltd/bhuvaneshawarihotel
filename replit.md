@@ -10,14 +10,27 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes
 
+**October 24, 2025 - Contact Information Updates and Button Fixes**
+- Updated all contact information throughout the application:
+  - Phone number changed to +91 9945779967
+  - Address updated to: 98, CBI Road, Lakshmi Block, 10th Cross, Mangalagiri RT Nagar Post, Bengaluru
+- Fixed Call and WhatsApp buttons on Contact page:
+  - Converted from onClick handlers to anchor tags (`<a>` with `href`) for better mobile compatibility
+  - Used shadcn/ui Button's `asChild` prop pattern for proper semantic HTML
+  - Ensures tel: and wa.me: protocols work correctly even in iframe/webview contexts
+- Updated contact details across Contact, About, and Privacy Policy pages
+- Server storage (hotelInfo) updated with new contact information
+
 **October 24, 2025 - Replit Environment Setup**
 - Successfully imported GitHub project and configured for Replit environment
 - Installed all project dependencies (478 packages)
 - Verified Vite dev server configuration with `allowedHosts: true` for Replit proxy compatibility
 - Confirmed server binding to `0.0.0.0:5000` as required by Replit
 - Configured deployment settings using autoscale target with build and production run commands
+- Added Express static file serving for /attached_assets to fix image display
+- Created comprehensive Privacy Policy page with no data collection statement and children's policy
+- Completed full rebranding from "Luxury Haven" to "Bhuvaneshwari hotel"
 - Application successfully running with all features functional
-- Frontend displays correctly with hero section, room categories, and bottom navigation
 
 ## System Architecture
 
