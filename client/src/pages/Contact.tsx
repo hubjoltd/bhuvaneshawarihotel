@@ -34,15 +34,6 @@ export default function Contact() {
     },
   });
 
-  const handleCall = () => {
-    window.location.href = "tel:+919945779967";
-  };
-
-  const handleWhatsApp = () => {
-    const message = "Hi! I'd like to inquire about room availability.";
-    window.open(`https://wa.me/919945779967?text=${encodeURIComponent(message)}`, '_blank');
-  };
-
   const onSubmit = async (data: Enquiry) => {
     setIsSubmitting(true);
     
@@ -102,27 +93,31 @@ Message: ${data.message}
             size="lg"
             variant="default"
             className="h-24 flex flex-col gap-2"
-            onClick={handleCall}
+            asChild
             data-testid="button-call-hotel"
           >
-            <Phone className="w-6 h-6" />
-            <div className="text-center">
-              <div className="font-semibold">Call Now</div>
-              <div className="text-xs opacity-90">Instant Support</div>
-            </div>
+            <a href="tel:+919945779967">
+              <Phone className="w-6 h-6" />
+              <div className="text-center">
+                <div className="font-semibold">Call Now</div>
+                <div className="text-xs opacity-90">Instant Support</div>
+              </div>
+            </a>
           </Button>
 
           <Button
             size="lg"
             className="h-24 flex flex-col gap-2 bg-[#25D366] hover:bg-[#20BA5A] text-white"
-            onClick={handleWhatsApp}
+            asChild
             data-testid="button-whatsapp-hotel"
           >
-            <MessageSquare className="w-6 h-6" />
-            <div className="text-center">
-              <div className="font-semibold">WhatsApp</div>
-              <div className="text-xs opacity-90">Quick Reply</div>
-            </div>
+            <a href="https://wa.me/919945779967?text=Hi!%20I'd%20like%20to%20inquire%20about%20room%20availability." target="_blank" rel="noopener noreferrer">
+              <MessageSquare className="w-6 h-6" />
+              <div className="text-center">
+                <div className="font-semibold">WhatsApp</div>
+                <div className="text-xs opacity-90">Quick Reply</div>
+              </div>
+            </a>
           </Button>
         </div>
 
