@@ -46,11 +46,6 @@ export default function Rooms() {
     }));
   };
 
-  const handleWhatsApp = (room: Room) => {
-    const message = `Hi! I'm interested in booking the ${room.name} (₹${room.price}/night). Could you provide more details?`;
-    window.open(`https://wa.me/?text=${encodeURIComponent(message)}`, '_blank');
-  };
-
   if (isLoading) {
     return (
       <div className="min-h-screen pb-20 px-4 py-6">
@@ -221,18 +216,27 @@ export default function Rooms() {
                 <Button
                   variant="outline"
                   className="flex-1"
+                  asChild
                   data-testid={`button-call-${room.id}`}
                 >
-                  <Phone className="w-4 h-4 mr-2" />
-                  Call
+                  <a href="tel:+919945779967">
+                    <Phone className="w-4 h-4 mr-2" />
+                    Call
+                  </a>
                 </Button>
                 <Button
                   className="flex-1"
-                  onClick={() => handleWhatsApp(room)}
+                  asChild
                   data-testid={`button-whatsapp-${room.id}`}
                 >
-                  <MessageSquare className="w-4 h-4 mr-2" />
-                  WhatsApp
+                  <a 
+                    href={`https://wa.me/919945779967?text=${encodeURIComponent(`Hi! I'm interested in booking the ${room.name} (₹${room.price}/night). Could you provide more details?`)}`}
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                  >
+                    <MessageSquare className="w-4 h-4 mr-2" />
+                    WhatsApp
+                  </a>
                 </Button>
               </CardFooter>
             </Card>
