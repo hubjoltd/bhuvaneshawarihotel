@@ -108,7 +108,7 @@ export class MemStorage implements IStorage {
       description: "A boutique hotel offering modern luxury and exceptional service",
       phone: "+919945779967",
       whatsapp: "919945779967",
-      email: "info@bhuvaneshwarihotel.com",
+      email: "bhuvaneshwarihotel2026@gmail.com",
       address: "98, CBI Road, Lakshmi Block, 10th Cross, Mangalagiri RT Nagar Post, Bengaluru",
       checkInTime: "2:00 PM",
       checkOutTime: "11:00 AM",

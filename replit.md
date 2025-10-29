@@ -10,11 +10,17 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes
 
+**October 29, 2025 - Privacy Policy Update and Email Change**
+- Replaced Privacy Policy with comprehensive legal text while maintaining "No Data Collection" banner
+- Updated contact email to: bhuvaneshwarihotel2026@gmail.com across all pages
+- Privacy Policy now includes full legal framework with definitions and user rights
+- Last updated date changed to October 29, 2025
+
 **October 24, 2025 - Contact Information Updates and Button Fixes**
 - Updated all contact information throughout the application:
   - Phone number changed to +91 9945779967
   - Address updated to: 98, CBI Road, Lakshmi Block, 10th Cross, Mangalagiri RT Nagar Post, Bengaluru
-- Fixed Call and WhatsApp buttons on Contact page:
+- Fixed Call and WhatsApp buttons on Contact and Rooms pages:
   - Converted from onClick handlers to anchor tags (`<a>` with `href`) for better mobile compatibility
   - Used shadcn/ui Button's `asChild` prop pattern for proper semantic HTML
   - Ensures tel: and wa.me: protocols work correctly even in iframe/webview contexts

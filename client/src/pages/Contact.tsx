@@ -139,7 +139,7 @@ Message: ${data.message}
               <Mail className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
               <div>
                 <p className="text-sm font-medium text-foreground">Email</p>
-                <p className="text-sm text-muted-foreground">info@bhuvaneshwarihotel.com</p>
+                <p className="text-sm text-muted-foreground">bhuvaneshwarihotel2026@gmail.com</p>
               </div>
             </div>
 
